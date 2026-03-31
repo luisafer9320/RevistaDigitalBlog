@@ -1,0 +1,36 @@
+# Archivos que Copilot debe ignorar
+node_modules/
+*.log
+.env
+.env.local
+.env.*.local
+dist/
+build/
+.cache/
+*.min.js
+*.min.css
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Archivos temporales
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# Archivos de IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Archivos de configuración que no queremos que Copilot modifique
+.gitignore
+.copilotignore
+package-lock.json
+yarn.lock
+
+# Archivos de documentación generados
+CHANGELOG.md
+CONTRIBUTING.md
